@@ -81,8 +81,16 @@ The root [vercel.json](./vercel.json) and serverless API handler [api/index.ts](
    - `ENABLE_LIVE_WEATHER`: `true`
 3. Deploy — Vercel runs `npm run vercel-build`, serves `client/dist`, routes `/api/*` to `api/index.ts`, and automatically switches the frontend to serverless HTTP polling when WebSockets are unavailable.
 
-### Option 2: Split Deployment (Frontend on Vercel + Backend on Render / Cloud Run)
-1. Deploy `server/` on Render ([render.yaml](./render.yaml)) or Google Cloud Run ([Dockerfile](./Dockerfile)).
+### Option 2: Unified Full-Stack Deployment on Render (Includes Real-Time Socket.IO)
+The root [render.yaml](./render.yaml) deploys both the React frontend (`client/dist`) and Express + Socket.IO backend in one Render Web Service:
+1. In **Render Dashboard → New + → Blueprint** (or **Web Service**), connect `shanukorukonda5-creator/promptwarswebsite`.
+2. Build Command: `npm install --include=dev && npm run build`
+3. Start Command: `npm run start --prefix server`
+4. Health Check Path: `/api/health`
+5. Add Environment Variables: `MONGODB_URI`, `GEMINI_API_KEY`, `GEMINI_MODEL=gemini-3.6-flash`, `ENABLE_LIVE_WEATHER=true`, `ENABLE_LIVE_ROUTING=false`.
+
+### Option 3: Split Deployment (Frontend on Vercel + Backend on Render / Cloud Run)
+1. Deploy `server/` on Render or Google Cloud Run ([Dockerfile](./Dockerfile)).
 2. Deploy `client/` on Vercel (set Root Directory to `client/`, using [client/vercel.json](./client/vercel.json)).
 3. Set `VITE_API_URL` in Vercel (e.g. `https://your-resqswarm-api.onrender.com`) and `CLIENT_ORIGIN` on the backend.
 

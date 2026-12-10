@@ -1,16 +1,21 @@
 services:
   - type: web
-    name: resqswarm-server
+    name: resqswarm-ai
     runtime: node
-    rootDir: server
-    buildCommand: npm install && npm run build
-    startCommand: npm run start
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm run start --prefix server
+    healthCheckPath: /api/health
     envVars:
       - key: NODE_ENV
         value: production
+      - key: GEMINI_MODEL
+        value: gemini-3.6-flash
+      - key: ENABLE_LIVE_WEATHER
+        value: "true"
+      - key: ENABLE_LIVE_ROUTING
+        value: "false"
       - key: MONGODB_URI
         sync: false
       - key: GEMINI_API_KEY
-        sync: false
-      - key: CLIENT_ORIGIN
         sync: false

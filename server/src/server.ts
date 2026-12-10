@@ -5,7 +5,7 @@ import { connectDatabase } from './config/db.js';
 import { seedVijayawadaDataset } from './seed/vijayawadaSeed.js';
 import { startLiveExecutionTicker } from './services/executionEngine.js';
 import { socketBus } from './socket/socketBus.js';
-import { createApp } from './app.js';
+import { createApp, resolveAllowedOrigin } from './app.js';
 
 async function bootstrap() {
   await connectDatabase();
@@ -15,7 +15,7 @@ async function bootstrap() {
   const server = http.createServer(app);
   const io = new SocketIOServer(server, {
     cors: {
-      origin: env.nodeEnv === 'production' ? env.clientOrigin : '*',
+      origin: resolveAllowedOrigin(),
       methods: ['GET', 'POST', 'PATCH'],
     },
   });
@@ -31,8 +31,8 @@ async function bootstrap() {
 
   startLiveExecutionTicker();
 
-  server.listen(env.port, () => {
-    console.log(`[ResQSwarm Server] Running on http://localhost:${env.port}`);
+  server.listen(env.port, '0.0.0.0', () => {
+    console.log(`[ResQSwarm Server] Running on http://0.0.0.0:${env.port}`);
   });
 }
 
