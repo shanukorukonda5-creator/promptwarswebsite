@@ -1,0 +1,1388 @@
+{
+  "metadata": {
+    "name": "ResQSwarm Real Open Disaster & Emergency Infrastructure Dataset",
+    "sources": [
+      "NASA EONET v3 Open Natural Events API",
+      "USGS M4.5+ Weekly Earthquake GeoJSON Feed",
+      "OpenStreetMap Nominatim (Real Vijayawada Hospitals & Emergency Stations)"
+    ],
+    "fetchedAt": "2026-12-10T07:02:24.121Z",
+    "maxAllowedSizeMb": 10
+  },
+  "nasaEonetEvents": [
+    {
+      "id": "EONET_26968",
+      "title": "Tropical Cyclone Kaani",
+      "category": "Severe Storms",
+      "date": "2026-12-08T06:00:00Z",
+      "coordinates": [
+        80.8,
+        3.6
+      ],
+      "sourceUrl": "https://www.metoc.navy.mil/jtwc/products/io0626.tcw"
+    },
+    {
+      "id": "EONET_26868",
+      "title": "Tropical Cyclone Xavier",
+      "category": "Severe Storms",
+      "date": "2026-12-03T12:00:00Z",
+      "coordinates": [
+        175.6,
+        -9.9
+      ],
+      "sourceUrl": "https://www.metoc.navy.mil/jtwc/products/sh0627.tcw"
+    },
+    {
+      "id": "EONET_26869",
+      "title": "Tropical Cyclone Bertrand",
+      "category": "Severe Storms",
+      "date": "2026-12-03T06:00:00Z",
+      "coordinates": [
+        91.1,
+        -5.9
+      ],
+      "sourceUrl": "https://www.metoc.navy.mil/jtwc/products/sh0527.tcw"
+    },
+    {
+      "id": "EONET_26866",
+      "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+      "category": "Wildfires",
+      "date": "2026-12-02T08:15:00Z",
+      "coordinates": [
+        -86.753737,
+        31.0263
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000541"
+    },
+    {
+      "id": "EONET_26865",
+      "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+      "category": "Wildfires",
+      "date": "2026-12-01T10:16:00Z",
+      "coordinates": [
+        -118.710841,
+        42.936235
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-ORBUD-002761"
+    },
+    {
+      "id": "EONET_26867",
+      "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+      "category": "Wildfires",
+      "date": "2026-12-01T08:58:00Z",
+      "coordinates": [
+        -95.249783,
+        29.156017
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000438"
+    },
+    {
+      "id": "EONET_26791",
+      "title": "Wildfire Dugger, Cleburne, Alabama",
+      "category": "Wildfires",
+      "date": "2026-11-25T10:43:00Z",
+      "coordinates": [
+        -85.567703,
+        33.877067
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000537"
+    },
+    {
+      "id": "EONET_26792",
+      "title": "Wildfire Bagley, Lafayette, Mississippi",
+      "category": "Wildfires",
+      "date": "2026-11-24T10:44:00Z",
+      "coordinates": [
+        -89.405333,
+        34.478889
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000751"
+    },
+    {
+      "id": "EONET_26793",
+      "title": "Prescribed Fire rx-Scuppernong South, Waukesha, Wisconsin",
+      "category": "Wildfires",
+      "date": "2026-11-24T08:15:00Z",
+      "coordinates": [
+        -88.5082286,
+        42.8927838
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WIWIS-RX3541"
+    },
+    {
+      "id": "EONET_26661",
+      "title": "Wildfire Little Ridge, Highland, Virginia",
+      "category": "Wildfires",
+      "date": "2026-11-21T23:15:00Z",
+      "coordinates": [
+        -79.791367,
+        38.313617
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-VAVAF-260139"
+    },
+    {
+      "id": "EONET_26662",
+      "title": "Wildfire White Oak Flat, Alleghany, Virginia",
+      "category": "Wildfires",
+      "date": "2026-11-20T13:16:00Z",
+      "coordinates": [
+        -79.862117,
+        37.8422
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-VAVAF-260136"
+    },
+    {
+      "id": "EONET_26568",
+      "title": "Wildfire Greene - Caney Creek Lane, Greene, Tennessee",
+      "category": "Wildfires",
+      "date": "2026-11-18T14:11:00Z",
+      "coordinates": [
+        -82.7985,
+        36.36301667
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TNTNS-261114"
+    },
+    {
+      "id": "EONET_26569",
+      "title": "Prescribed Fire 2027 TXTMR HFR RX, Matagorda, Texas",
+      "category": "Wildfires",
+      "date": "2026-11-18T09:44:00Z",
+      "coordinates": [
+        -95.80795,
+        28.762433
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-TXHGR-000422"
+    },
+    {
+      "id": "EONET_26571",
+      "title": "Prescribed Fire OAK Compartment 29 RX, Bibb, Alabama",
+      "category": "Wildfires",
+      "date": "2026-11-18T09:18:00Z",
+      "coordinates": [
+        -87.347136,
+        32.945935
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000534"
+    },
+    {
+      "id": "EONET_26572",
+      "title": "Prescribed Fire rx-Lapham Good Oak 2026, Waukesha, Wisconsin",
+      "category": "Wildfires",
+      "date": "2026-11-18T08:47:00Z",
+      "coordinates": [
+        -88.3992015,
+        43.0403647
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WIWIS-RX3524"
+    },
+    {
+      "id": "EONET_26573",
+      "title": "Prescribed Fire STEELY MILL RX, El Dorado, California",
+      "category": "Wildfires",
+      "date": "2026-11-16T11:32:00Z",
+      "coordinates": [
+        -120.50025,
+        38.619383
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CAENF-035548"
+    },
+    {
+      "id": "EONET_26665",
+      "title": "Prescribed Fire RX D7 Second Skinny Landings, Mineral, Montana",
+      "category": "Wildfires",
+      "date": "2026-11-16T09:41:00Z",
+      "coordinates": [
+        -114.752017,
+        47.122717
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MTLNF-260581"
+    },
+    {
+      "id": "EONET_26575",
+      "title": "Prescribed Fire Elk/Clark Piles RX, Coconino, Arizona",
+      "category": "Wildfires",
+      "date": "2026-11-16T09:06:00Z",
+      "coordinates": [
+        -111.578139,
+        35.050444
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCOF-001646"
+    },
+    {
+      "id": "EONET_26465",
+      "title": "Wildfire Range 47, Forrest, Mississippi",
+      "category": "Wildfires",
+      "date": "2026-11-13T15:18:00Z",
+      "coordinates": [
+        -89.159329,
+        31.099822
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000723"
+    },
+    {
+      "id": "EONET_26464",
+      "title": "Wildfire 201W, Perry, Mississippi",
+      "category": "Wildfires",
+      "date": "2026-11-13T13:31:00Z",
+      "coordinates": [
+        -89.079783,
+        31.119783
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000720"
+    },
+    {
+      "id": "EONET_26469",
+      "title": "Prescribed Fire rx-Northern Scuppernong, Waukesha, Wisconsin",
+      "category": "Wildfires",
+      "date": "2026-11-13T10:30:00Z",
+      "coordinates": [
+        -88.4829256,
+        42.9241779
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WIWIS-RX3504"
+    },
+    {
+      "id": "EONET_26467",
+      "title": "Prescribed Fire 3R RX - KRUMM MP, Stevens, Washington",
+      "category": "Wildfires",
+      "date": "2026-11-12T11:59:00Z",
+      "coordinates": [
+        -117.533129,
+        48.402056
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-002229"
+    },
+    {
+      "id": "EONET_26468",
+      "title": "Prescribed Fire Holly Springs 119-1 &amp; 84-2 RX, Lafayette, Mississippi",
+      "category": "Wildfires",
+      "date": "2026-11-12T09:20:00Z",
+      "coordinates": [
+        -89.421184,
+        34.49329
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000714"
+    },
+    {
+      "id": "EONET_26331",
+      "title": "Wildfire Red Hill, Perry, Mississippi",
+      "category": "Wildfires",
+      "date": "2026-11-12T00:22:00Z",
+      "coordinates": [
+        -89.063853,
+        31.130069
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000713"
+    },
+    {
+      "id": "EONET_26332",
+      "title": "Prescribed Fire Bienville CPT 29 Sub 2 RX, Scott, Mississippi",
+      "category": "Wildfires",
+      "date": "2026-11-11T09:57:00Z",
+      "coordinates": [
+        -89.5974,
+        32.425
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000709"
+    },
+    {
+      "id": "EONET_26576",
+      "title": "Prescribed Fire TSK Compartment 6 RX, Macon, Alabama",
+      "category": "Wildfires",
+      "date": "2026-11-11T08:18:00Z",
+      "coordinates": [
+        -85.653222,
+        32.446972
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000525"
+    },
+    {
+      "id": "EONET_26577",
+      "title": "Prescribed Fire Strawberry RX, Wasatch, Utah",
+      "category": "Wildfires",
+      "date": "2026-11-10T17:06:00Z",
+      "coordinates": [
+        -111.2668,
+        40.31
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-UTUWF-200865"
+    },
+    {
+      "id": "EONET_26333",
+      "title": "Prescribed Fire Compartment 170 RX, Greene, Georgia",
+      "category": "Wildfires",
+      "date": "2026-11-09T16:30:00Z",
+      "coordinates": [
+        -83.259363,
+        33.747313
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-GACHF-260217"
+    },
+    {
+      "id": "EONET_26663",
+      "title": "Prescribed Fire 3R RX - ROCKY MP, Stevens, Washington",
+      "category": "Wildfires",
+      "date": "2026-11-09T11:50:00Z",
+      "coordinates": [
+        -117.618779,
+        48.387611
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-002230"
+    },
+    {
+      "id": "EONET_26258",
+      "title": "Wildfire FOOT CREEK, Johnson, Wyoming",
+      "category": "Wildfires",
+      "date": "2026-11-05T16:11:00Z",
+      "coordinates": [
+        -106.93255,
+        44.318717
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WYBHF-000401"
+    },
+    {
+      "id": "EONET_26260",
+      "title": "Prescribed Fire Cold Springs RX, Wasatch, Utah",
+      "category": "Wildfires",
+      "date": "2026-11-03T10:48:00Z",
+      "coordinates": [
+        -110.943493,
+        40.511329
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-UTUWF-200860"
+    },
+    {
+      "id": "EONET_26057",
+      "title": "Wildfire Wild River, Coos, New Hampshire",
+      "category": "Wildfires",
+      "date": "2026-11-02T07:58:00Z",
+      "coordinates": [
+        -71.031283,
+        44.330583
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-NHWMF-000182"
+    },
+    {
+      "id": "EONET_25984",
+      "title": "Prescribed Fire Dry Lake Hills Piles RX, Coconino, Arizona",
+      "category": "Wildfires",
+      "date": "2026-10-30T10:13:00Z",
+      "coordinates": [
+        -111.616667,
+        35.266667
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCOF-001612"
+    },
+    {
+      "id": "EONET_25990",
+      "title": "Iceberg B22K",
+      "category": "Sea and Lake Ice",
+      "date": "2026-10-30T00:00:00Z",
+      "coordinates": [
+        163.35,
+        -69.76
+      ],
+      "sourceUrl": "https://usicecenter.gov/pub/Iceberg_Tabular.csv"
+    },
+    {
+      "id": "EONET_25986",
+      "title": "Prescribed Fire McCarty Piles RX, Coconino, Arizona",
+      "category": "Wildfires",
+      "date": "2026-10-29T12:16:00Z",
+      "coordinates": [
+        -111.262694,
+        34.513944
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCOF-001609"
+    },
+    {
+      "id": "EONET_25985",
+      "title": "Prescribed Fire Freidland-Chimney Piles RX, Coconino, Arizona",
+      "category": "Wildfires",
+      "date": "2026-10-29T11:37:00Z",
+      "coordinates": [
+        -111.666667,
+        35.283333
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCOF-001608"
+    },
+    {
+      "id": "EONET_26056",
+      "title": "Prescribed Fire TON RX - BAILEY LOST HP, Okanogan, Washington",
+      "category": "Wildfires",
+      "date": "2026-10-29T11:08:00Z",
+      "coordinates": [
+        -119.055205,
+        48.532726
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-002153"
+    },
+    {
+      "id": "EONET_25827",
+      "title": "Wildfire South Tank Trail, Perry, Mississippi",
+      "category": "Wildfires",
+      "date": "2026-10-28T18:02:00Z",
+      "coordinates": [
+        -89.097783,
+        31.085833
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000680"
+    },
+    {
+      "id": "EONET_26259",
+      "title": "Prescribed Fire 3R RX - DRUMMOND MP, Stevens, Washington",
+      "category": "Wildfires",
+      "date": "2026-10-28T11:42:00Z",
+      "coordinates": [
+        -117.533129,
+        48.402056
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-002228"
+    },
+    {
+      "id": "EONET_25829",
+      "title": "Prescribed Fire Walker Hill 3 Piles RX, Coconino, Arizona",
+      "category": "Wildfires",
+      "date": "2026-10-28T11:22:00Z",
+      "coordinates": [
+        -111.835978,
+        35.259781
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCOF-001563"
+    },
+    {
+      "id": "EONET_25830",
+      "title": "Prescribed Fire Brie Slash Piles RX, Coconino, Arizona",
+      "category": "Wildfires",
+      "date": "2026-10-28T11:21:00Z",
+      "coordinates": [
+        -111.315915,
+        34.545833
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCOF-001597"
+    },
+    {
+      "id": "EONET_25828",
+      "title": "Prescribed Fire Newman 3 Piles RX, Coconino, Arizona",
+      "category": "Wildfires",
+      "date": "2026-10-28T10:09:00Z",
+      "coordinates": [
+        -111.639444,
+        35.017139
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCOF-001600"
+    },
+    {
+      "id": "EONET_26334",
+      "title": "Prescribed Fire REP RX - WALKER HP, Ferry, Washington",
+      "category": "Wildfires",
+      "date": "2026-10-26T11:39:00Z",
+      "coordinates": [
+        -118.561685,
+        48.675381
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001045"
+    },
+    {
+      "id": "EONET_25769",
+      "title": "Wildfire Range  47B, Forrest, Mississippi",
+      "category": "Wildfires",
+      "date": "2026-10-24T17:10:00Z",
+      "coordinates": [
+        -89.161,
+        31.099
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MSMNF-000672"
+    },
+    {
+      "id": "EONET_25590",
+      "title": "Wildfire BEE HAVEN (2) (24-06), Hamilton, Florida",
+      "category": "Wildfires",
+      "date": "2026-10-22T21:45:00Z",
+      "coordinates": [
+        -82.8577778,
+        30.4952778
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-FLFLS-260601105"
+    },
+    {
+      "id": "EONET_25768",
+      "title": "Prescribed Fire Frog Tank 2 Piles RX, Coconino, Arizona",
+      "category": "Wildfires",
+      "date": "2026-10-21T15:57:00Z",
+      "coordinates": [
+        -111.657083,
+        34.962583
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-AZCOF-001589"
+    },
+    {
+      "id": "EONET_25455",
+      "title": "Prescribed Fire STE - Goodin Ridge RX, McCreary, Kentucky",
+      "category": "Wildfires",
+      "date": "2026-10-18T08:25:00Z",
+      "coordinates": [
+        -84.376511,
+        36.948746
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-KYDBF-260285"
+    },
+    {
+      "id": "EONET_25591",
+      "title": "Wildfire Bras, Sanders, Montana",
+      "category": "Wildfires",
+      "date": "2026-10-17T23:28:00Z",
+      "coordinates": [
+        -114.5861111,
+        47.2780556
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-MTFHA-000179"
+    },
+    {
+      "id": "EONET_25450",
+      "title": "Wildfire COOLEY, Mendocino, California",
+      "category": "Wildfires",
+      "date": "2026-10-16T20:14:00Z",
+      "coordinates": [
+        -123.188056,
+        38.819722
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CAMEU-012265"
+    },
+    {
+      "id": "EONET_25452",
+      "title": "Wildfire NORTE, Orange, California",
+      "category": "Wildfires",
+      "date": "2026-10-16T14:52:00Z",
+      "coordinates": [
+        -117.63483,
+        33.47965118
+      ],
+      "sourceUrl": "https://irwin.doi.gov/observer/incidents/2026-CAORC-149182"
+    }
+  ],
+  "usgsEarthquakes": [
+    {
+      "id": "us6000uhet",
+      "place": "227 km NW of Port-Olry, Vanuatu",
+      "magnitude": 4.9,
+      "time": "2026-12-10T05:09:48.093Z",
+      "coordinates": [
+        165.3717,
+        -13.8232
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet"
+    },
+    {
+      "id": "us6000uhe5",
+      "place": "121 km WNW of Hihifo, Tonga",
+      "magnitude": 5.1,
+      "time": "2026-12-10T02:07:37.210Z",
+      "coordinates": [
+        -174.8281,
+        -15.4948
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhe5"
+    },
+    {
+      "id": "us6000uhdn",
+      "place": "12 km SE of Kíssamos, Greece",
+      "magnitude": 4.5,
+      "time": "2026-12-10T00:17:23.110Z",
+      "coordinates": [
+        23.7425,
+        35.4048
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn"
+    },
+    {
+      "id": "us6000uhdh",
+      "place": "Kermadec Islands, New Zealand",
+      "magnitude": 5,
+      "time": "2026-12-09T23:45:49.493Z",
+      "coordinates": [
+        -177.4924,
+        -30.1991
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdh"
+    },
+    {
+      "id": "us6000uhd0",
+      "place": "60 km W of Pizarro, Colombia",
+      "magnitude": 4.5,
+      "time": "2026-12-09T22:28:35.760Z",
+      "coordinates": [
+        -77.9126,
+        4.995
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhd0"
+    },
+    {
+      "id": "us6000uhct",
+      "place": "30 km S of Kimbe, Papua New Guinea",
+      "magnitude": 5.1,
+      "time": "2026-12-09T21:41:44.919Z",
+      "coordinates": [
+        150.0895,
+        -5.825
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhct"
+    },
+    {
+      "id": "us6000uhc0",
+      "place": "80 km SSW of Lakatoro, Vanuatu",
+      "magnitude": 4.6,
+      "time": "2026-12-09T20:21:12.165Z",
+      "coordinates": [
+        167.0577,
+        -16.7422
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc0"
+    },
+    {
+      "id": "us6000uhb3",
+      "place": "61 km SSW of Trenggalek, Indonesia",
+      "magnitude": 5,
+      "time": "2026-12-09T18:01:23.179Z",
+      "coordinates": [
+        111.4983,
+        -8.5909
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3"
+    },
+    {
+      "id": "us6000uhb2",
+      "place": "Rat Islands, Aleutian Islands, Alaska",
+      "magnitude": 4.6,
+      "time": "2026-12-09T17:56:56.409Z",
+      "coordinates": [
+        177.0245,
+        51.4695
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb2"
+    },
+    {
+      "id": "us6000uhau",
+      "place": "79 km SE of Phek, India",
+      "magnitude": 4.6,
+      "time": "2026-12-09T17:32:00.651Z",
+      "coordinates": [
+        95.0957,
+        25.2015
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhau"
+    },
+    {
+      "id": "us6000uhaa",
+      "place": "southeast of the Loyalty Islands",
+      "magnitude": 4.5,
+      "time": "2026-12-09T16:47:26.248Z",
+      "coordinates": [
+        171.0758,
+        -22.3683
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhaa"
+    },
+    {
+      "id": "us6000uh99",
+      "place": "22 km ENE of Calingasta, Argentina",
+      "magnitude": 4.5,
+      "time": "2026-12-09T16:07:04.524Z",
+      "coordinates": [
+        -69.199,
+        -31.2547
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh99"
+    },
+    {
+      "id": "us6000uh7x",
+      "place": "western Indian-Antarctic Ridge",
+      "magnitude": 5.9,
+      "time": "2026-12-09T14:49:05.132Z",
+      "coordinates": [
+        123.7123,
+        -48.8764
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x"
+    },
+    {
+      "id": "us6000uh9k",
+      "place": "south of the Fiji Islands",
+      "magnitude": 4.5,
+      "time": "2026-12-09T14:26:08.713Z",
+      "coordinates": [
+        179.93,
+        -25.3327
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9k"
+    },
+    {
+      "id": "us6000uh7f",
+      "place": "133 km SW of Bandar Lampung, Indonesia",
+      "magnitude": 4.5,
+      "time": "2026-12-09T12:03:12.739Z",
+      "coordinates": [
+        104.5226,
+        -6.3793
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7f"
+    },
+    {
+      "id": "us6000uh78",
+      "place": "121 km ENE of Murghob, Tajikistan",
+      "magnitude": 4.5,
+      "time": "2026-12-09T11:10:11.067Z",
+      "coordinates": [
+        75.3141,
+        38.4422
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh78"
+    },
+    {
+      "id": "us6000uh77",
+      "place": "268 km SSE of Tabiauan, Philippines",
+      "magnitude": 5.3,
+      "time": "2026-12-09T11:07:18.213Z",
+      "coordinates": [
+        122.9091,
+        3.8238
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77"
+    },
+    {
+      "id": "us6000uh70",
+      "place": "154 km WSW of Tual, Indonesia",
+      "magnitude": 4.6,
+      "time": "2026-12-09T09:54:55.331Z",
+      "coordinates": [
+        131.4254,
+        -6.0713
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70"
+    },
+    {
+      "id": "us6000uh6v",
+      "place": "25 km SSW of Lae, Papua New Guinea",
+      "magnitude": 5.1,
+      "time": "2026-12-09T09:08:54.566Z",
+      "coordinates": [
+        146.9016,
+        -6.9292
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v"
+    },
+    {
+      "id": "us6000uh5u",
+      "place": "42 km NNW of Güiria, Venezuela",
+      "magnitude": 4.6,
+      "time": "2026-12-09T04:04:00.801Z",
+      "coordinates": [
+        -62.3746,
+        10.954
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u"
+    },
+    {
+      "id": "us6000uh2w",
+      "place": "270 km SE of Attu Station, Alaska",
+      "magnitude": 5.4,
+      "time": "2026-12-08T22:13:50.577Z",
+      "coordinates": [
+        176.4545,
+        51.4848
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2w"
+    },
+    {
+      "id": "us6000uh2x",
+      "place": "Carlsberg Ridge",
+      "magnitude": 4.7,
+      "time": "2026-12-08T20:51:16.124Z",
+      "coordinates": [
+        68.659,
+        -2.7085
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh2x"
+    },
+    {
+      "id": "us6000uh1e",
+      "place": "82 km SE of Gorontalo, Indonesia",
+      "magnitude": 4.6,
+      "time": "2026-12-08T20:10:09.559Z",
+      "coordinates": [
+        123.6372,
+        0.0628
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh1e"
+    },
+    {
+      "id": "us6000ugz7",
+      "place": "148 km S of Severo-Kuril’sk, Russia",
+      "magnitude": 4.5,
+      "time": "2026-12-08T14:06:51.794Z",
+      "coordinates": [
+        155.95,
+        49.342
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugz7"
+    },
+    {
+      "id": "us6000ugyx",
+      "place": "11 km SW of Camargo, Bolivia",
+      "magnitude": 4.5,
+      "time": "2026-12-08T11:59:43.885Z",
+      "coordinates": [
+        -65.2931,
+        -20.7143
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx"
+    },
+    {
+      "id": "us6000ugyu",
+      "place": "17 km S of Neochórion, Greece",
+      "magnitude": 4.6,
+      "time": "2026-12-08T11:07:27.257Z",
+      "coordinates": [
+        21.2933,
+        38.2558
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu"
+    },
+    {
+      "id": "us6000ugxw",
+      "place": "175 km NE of Lospalos, Timor Leste",
+      "magnitude": 4.9,
+      "time": "2026-12-08T05:55:57.024Z",
+      "coordinates": [
+        128.1716,
+        -7.4437
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxw"
+    },
+    {
+      "id": "us6000ugxt",
+      "place": "120 km SSW of Kokopo, Papua New Guinea",
+      "magnitude": 5,
+      "time": "2026-12-08T05:12:04.543Z",
+      "coordinates": [
+        151.7435,
+        -5.2975
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt"
+    },
+    {
+      "id": "us6000ugxs",
+      "place": "87 km SSE of Hihifo, Tonga",
+      "magnitude": 4.7,
+      "time": "2026-12-08T05:06:11.462Z",
+      "coordinates": [
+        -173.5004,
+        -16.6883
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs"
+    },
+    {
+      "id": "us6000ugxm",
+      "place": "174 km NNW of Sola, Vanuatu",
+      "magnitude": 4.9,
+      "time": "2026-12-08T04:18:11.701Z",
+      "coordinates": [
+        166.98,
+        -12.398
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm"
+    },
+    {
+      "id": "us6000ugx6",
+      "place": "180 km SE of Hihifo, Tonga",
+      "magnitude": 5,
+      "time": "2026-12-08T01:28:51.251Z",
+      "coordinates": [
+        -172.6446,
+        -17.1496
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6"
+    },
+    {
+      "id": "us6000ugww",
+      "place": "18 km NNE of Labuan Lombok, Indonesia",
+      "magnitude": 5,
+      "time": "2026-12-08T01:03:45.602Z",
+      "coordinates": [
+        116.7154,
+        -8.3377
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww"
+    },
+    {
+      "id": "us6000ugpu",
+      "place": "122 km NNE of Caluula, Somalia",
+      "magnitude": 4.7,
+      "time": "2026-12-07T15:23:20.251Z",
+      "coordinates": [
+        51.0584,
+        13.0304
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu"
+    },
+    {
+      "id": "us6000ugi5",
+      "place": "114 km N of Bereeda, Somalia",
+      "magnitude": 4.5,
+      "time": "2026-12-07T14:34:34.071Z",
+      "coordinates": [
+        51.2537,
+        12.8917
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugi5"
+    },
+    {
+      "id": "us6000ugd1",
+      "place": "130 km NNE of Caluula, Somalia",
+      "magnitude": 4.5,
+      "time": "2026-12-07T14:16:56.916Z",
+      "coordinates": [
+        51.0993,
+        13.0959
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugd1"
+    },
+    {
+      "id": "us6000ug9m",
+      "place": "133 km ENE of Diego de Almagro, Chile",
+      "magnitude": 5,
+      "time": "2026-12-07T13:12:14.683Z",
+      "coordinates": [
+        -68.8516,
+        -25.8565
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m"
+    },
+    {
+      "id": "us6000ug9i",
+      "place": "2 km ESE of Tarragona, Philippines",
+      "magnitude": 4.6,
+      "time": "2026-12-07T12:22:31.600Z",
+      "coordinates": [
+        126.4695,
+        7.0431
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i"
+    },
+    {
+      "id": "us6000ug9g",
+      "place": "100 km ESE of Madang, Papua New Guinea",
+      "magnitude": 4.8,
+      "time": "2026-12-07T12:14:09.363Z",
+      "coordinates": [
+        146.5922,
+        -5.6296
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g"
+    },
+    {
+      "id": "us6000ug9d",
+      "place": "180 km NW of Port-Olry, Vanuatu",
+      "magnitude": 4.9,
+      "time": "2026-12-07T11:08:53.405Z",
+      "coordinates": [
+        165.8025,
+        -13.9821
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d"
+    },
+    {
+      "id": "us6000ug99",
+      "place": "52 km NE of Calama, Chile",
+      "magnitude": 4.5,
+      "time": "2026-12-07T11:01:04.675Z",
+      "coordinates": [
+        -68.5418,
+        -22.1442
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99"
+    },
+    {
+      "id": "us6000ug8f",
+      "place": "71 km S of Gorontalo, Indonesia",
+      "magnitude": 4.6,
+      "time": "2026-12-07T07:10:25.624Z",
+      "coordinates": [
+        123.1042,
+        -0.1038
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f"
+    },
+    {
+      "id": "us6000ug86",
+      "place": "15 km SSE of Nakashibetsu, Japan",
+      "magnitude": 4.5,
+      "time": "2026-12-07T05:57:10.027Z",
+      "coordinates": [
+        145.057,
+        43.4193
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86"
+    },
+    {
+      "id": "us6000ug7p",
+      "place": "108 km SSE of Lata, Solomon Islands",
+      "magnitude": 4.8,
+      "time": "2026-12-07T04:09:34.363Z",
+      "coordinates": [
+        166.1964,
+        -11.6247
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p"
+    },
+    {
+      "id": "us6000ug7h",
+      "place": "249 km E of Levuka, Fiji",
+      "magnitude": 4.9,
+      "time": "2026-12-07T03:00:27.556Z",
+      "coordinates": [
+        -178.3234,
+        -18.0182
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h"
+    },
+    {
+      "id": "us6000ug75",
+      "place": "6 km WNW of Santa Ana Huista, Guatemala",
+      "magnitude": 5,
+      "time": "2026-12-07T01:08:45.021Z",
+      "coordinates": [
+        -91.8821,
+        15.697
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75"
+    },
+    {
+      "id": "us6000ug6b",
+      "place": "120 km NNE of Cabodiongan, Philippines",
+      "magnitude": 4.6,
+      "time": "2026-12-06T22:22:30.645Z",
+      "coordinates": [
+        125.613,
+        13.6002
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b"
+    },
+    {
+      "id": "us6000ug5g",
+      "place": "75 km SSE of Vilyuchinsk, Russia",
+      "magnitude": 4.8,
+      "time": "2026-12-06T19:50:08.038Z",
+      "coordinates": [
+        158.6338,
+        52.2657
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5g"
+    },
+    {
+      "id": "us6000ug59",
+      "place": "123 km ENE of Turpan, China",
+      "magnitude": 4.9,
+      "time": "2026-12-06T19:26:31.344Z",
+      "coordinates": [
+        90.6566,
+        43.2151
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug59"
+    },
+    {
+      "id": "us6000ug4w",
+      "place": "west of the Galapagos Islands",
+      "magnitude": 5,
+      "time": "2026-12-06T18:31:24.661Z",
+      "coordinates": [
+        -99.14,
+        2.1259
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w"
+    },
+    {
+      "id": "us6000ug4r",
+      "place": "57 km NW of Baa, Indonesia",
+      "magnitude": 5.2,
+      "time": "2026-12-06T17:33:57.347Z",
+      "coordinates": [
+        122.7149,
+        -10.3308
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r"
+    },
+    {
+      "id": "us6000ug4m",
+      "place": "Antarctic Peninsula",
+      "magnitude": 4.7,
+      "time": "2026-12-06T16:17:48.233Z",
+      "coordinates": [
+        -62.0425,
+        -64.822
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m"
+    },
+    {
+      "id": "us6000ug40",
+      "place": "52 km NNW of Pante Makasar, Timor Leste",
+      "magnitude": 4.6,
+      "time": "2026-12-06T13:50:44.061Z",
+      "coordinates": [
+        124.1377,
+        -8.7882
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40"
+    },
+    {
+      "id": "us6000ug3u",
+      "place": "266 km ESE of Attu Station, Alaska",
+      "magnitude": 4.7,
+      "time": "2026-12-06T13:24:50.716Z",
+      "coordinates": [
+        176.5695,
+        51.6462
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3u"
+    },
+    {
+      "id": "us6000ug3n",
+      "place": "249 km ESE of Tadine, New Caledonia",
+      "magnitude": 5.2,
+      "time": "2026-12-06T12:47:38.883Z",
+      "coordinates": [
+        170.2432,
+        -22.0207
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n"
+    },
+    {
+      "id": "us6000ug3j",
+      "place": "D'Entrecasteaux Islands region",
+      "magnitude": 5.6,
+      "time": "2026-12-06T12:21:33.670Z",
+      "coordinates": [
+        154.1799,
+        -9.8918
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3j"
+    },
+    {
+      "id": "us6000ug3i",
+      "place": "D'Entrecasteaux Islands region",
+      "magnitude": 4.9,
+      "time": "2026-12-06T12:17:48.594Z",
+      "coordinates": [
+        154.1613,
+        -10.0884
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3i"
+    },
+    {
+      "id": "us6000ug3f",
+      "place": "D'Entrecasteaux Islands region",
+      "magnitude": 4.8,
+      "time": "2026-12-06T11:40:27.895Z",
+      "coordinates": [
+        154.4747,
+        -9.7111
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3f"
+    },
+    {
+      "id": "us6000ug3a",
+      "place": "Fiji region",
+      "magnitude": 4.8,
+      "time": "2026-12-06T10:00:06.288Z",
+      "coordinates": [
+        -179.8082,
+        -21.7993
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3a"
+    },
+    {
+      "id": "us6000ug36",
+      "place": "293 km SW of Gizo, Solomon Islands",
+      "magnitude": 4.6,
+      "time": "2026-12-06T09:12:24.603Z",
+      "coordinates": [
+        154.8414,
+        -9.8613
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug36"
+    },
+    {
+      "id": "us6000ug2p",
+      "place": "101 km N of Baukau, Timor Leste",
+      "magnitude": 4.5,
+      "time": "2026-12-06T07:15:49.423Z",
+      "coordinates": [
+        126.4171,
+        -7.5563
+      ],
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2p"
+    }
+  ],
+  "vijayawadaFacilities": [
+    {
+      "osmId": 8774956334,
+      "type": "hospital",
+      "name": "Dr T V S Clinic",
+      "fullAddress": "Dr T V S Clinic, Vaccination centre, Andhra Ratna Street, Hanuman Pet, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520003, India",
+      "lat": 16.5160779,
+      "lng": 80.6231327
+    },
+    {
+      "osmId": 6770944927,
+      "type": "hospital",
+      "name": "Meher Hospitals",
+      "fullAddress": "Meher Hospitals, Gnanolive Street, Gandhi Nagar, Ayodhya Nagar, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520003, India",
+      "lat": 16.5173393,
+      "lng": 80.6290859
+    },
+    {
+      "osmId": 6760998149,
+      "type": "hospital",
+      "name": "Nori Multi Speciality Hospital",
+      "fullAddress": "Nori Multi Speciality Hospital, Gnanolive Street, Gandhi Nagar, Ayodhya Nagar, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520003, India",
+      "lat": 16.5187317,
+      "lng": 80.631001
+    },
+    {
+      "osmId": 7793324097,
+      "type": "hospital",
+      "name": "Paramathma Multispeciality Dental Hospital",
+      "fullAddress": "Paramathma Multispeciality Dental Hospital, Nehru Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+      "lat": 16.522545,
+      "lng": 80.617298
+    },
+    {
+      "osmId": 6773665872,
+      "type": "hospital",
+      "name": "Sri Arvind Hospital",
+      "fullAddress": "Sri Arvind Hospital, Nehru Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+      "lat": 16.522075,
+      "lng": 80.6169875
+    },
+    {
+      "osmId": 7793324088,
+      "type": "hospital",
+      "name": "Hope Hospital",
+      "fullAddress": "Hope Hospital, Nehru Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+      "lat": 16.5238653,
+      "lng": 80.6176713
+    },
+    {
+      "osmId": 279711113,
+      "type": "hospital",
+      "name": "Government General Hospital",
+      "fullAddress": "Government General Hospital, Road to Parcel Office Vijayawada Railway station, Kaleswara Rao Market, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520008, India",
+      "lat": 16.5128683,
+      "lng": 80.6186485
+    },
+    {
+      "osmId": 7793433251,
+      "type": "hospital",
+      "name": "Dharma Hospital",
+      "fullAddress": "Dharma Hospital, Besant Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520002, India",
+      "lat": 16.5113444,
+      "lng": 80.6264939
+    },
+    {
+      "osmId": 7793433280,
+      "type": "hospital",
+      "name": "Dr. Sohan Singh Homeo Hospital",
+      "fullAddress": "Dr. Sohan Singh Homeo Hospital, Besant Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520002, India",
+      "lat": 16.5111946,
+      "lng": 80.6263221
+    },
+    {
+      "osmId": 7793324114,
+      "type": "hospital",
+      "name": "Hospital Jyo",
+      "fullAddress": "Hospital Jyo, Vijawada Bypass Road, Vijayawada Urban, Ayodhya Nagar, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+      "lat": 16.5268099,
+      "lng": 80.6195922
+    },
+    {
+      "osmId": 6768451024,
+      "type": "hospital",
+      "name": "Prabha Nursing Home",
+      "fullAddress": "Prabha Nursing Home, Babu Rajendra Prasad Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+      "lat": 16.5196549,
+      "lng": 80.615007
+    },
+    {
+      "osmId": 14058659401,
+      "type": "hospital",
+      "name": "Arya Vaidya Sala Kottakkal",
+      "fullAddress": "Arya Vaidya Sala Kottakkal, MG Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+      "lat": 16.510167,
+      "lng": 80.623642
+    },
+    {
+      "osmId": 7793324118,
+      "type": "hospital",
+      "name": "Apollo Hospitals",
+      "fullAddress": "Apollo Hospitals, Vijawada Bypass Road, Vijayawada Urban, Ayodhya Nagar, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+      "lat": 16.52711,
+      "lng": 80.619441
+    },
+    {
+      "osmId": 11593950501,
+      "type": "hospital",
+      "name": "Global Multi Speciality Hospital",
+      "fullAddress": "Global Multi Speciality Hospital, MDR074, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+      "lat": 16.5111816,
+      "lng": 80.6186829
+    },
+    {
+      "osmId": 6773657778,
+      "type": "hospital",
+      "name": "Amma Hospital - Krishna",
+      "fullAddress": "Amma Hospital - Krishna, Potti Sriramulu College Road, Vijayawada Urban, Vidhyadharapuram, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+      "lat": 16.5213469,
+      "lng": 80.6145899
+    },
+    {
+      "osmId": 6770944230,
+      "type": "hospital",
+      "name": "Sankara Eye Hospital",
+      "fullAddress": "Sankara Eye Hospital, Kaleswara Rao Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520002, India",
+      "lat": 16.512686,
+      "lng": 80.6310788
+    },
+    {
+      "osmId": 7793378162,
+      "type": "hospital",
+      "name": "Sree Multi Speciality Hospital",
+      "fullAddress": "Sree Multi Speciality Hospital, Vijayawada Bypass rd Jawaharlal Nehru Marg, Gandhi Nagar, Ayodhya Nagar, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520011, India",
+      "lat": 16.520605,
+      "lng": 80.633434
+    },
+    {
+      "osmId": 6768455453,
+      "type": "hospital",
+      "name": "Sridevi Eye Hospital",
+      "fullAddress": "Sridevi Eye Hospital, Babu Rajendra Prasad Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520001, India",
+      "lat": 16.5171438,
+      "lng": 80.6141822
+    },
+    {
+      "osmId": 6768287819,
+      "type": "hospital",
+      "name": "Sri Venkata Sai Urology and Maternity Center",
+      "fullAddress": "Sri Venkata Sai Urology and Maternity Center, Kaleswara Rao Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520002, India",
+      "lat": 16.5121833,
+      "lng": 80.6309433
+    },
+    {
+      "osmId": 6768283958,
+      "type": "hospital",
+      "name": "Andhra Hospitals",
+      "fullAddress": "Andhra Hospitals, Prakasam Road, Vijayawada Urban, Krishna Lanka, Vijayawada, Vijayawada Urban Mandal, NTR District, Andhra Pradesh, 520002, India",
+      "lat": 16.5110582,
+      "lng": 80.6296981
+    }
+  ]
+}

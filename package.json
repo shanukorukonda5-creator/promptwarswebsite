@@ -1,0 +1,23 @@
+{
+  "name": "resqswarm-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "description": "ResQSwarm AI — Autonomous Emergency Response & Supply Chain Logistics Swarm",
+  "scripts": {
+    "dev": "concurrently -n SERVER,CLIENT -c cyan,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix server && npm run build --prefix client",
+    "vercel-build": "npm run build",
+    "test": "npm run test --prefix server && npm run test --prefix client",
+    "test:e2e": "node tests/e2e.mjs",
+    "seed": "npm run seed --prefix server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "playwright-core": "^1.59.1"
+  }
+}
